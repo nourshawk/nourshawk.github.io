@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "About Me"
 ---
 
-About this site
+Hello! My name is Nour. I'm currently a Master's of Data Science Student. I'm hoping to break into the field of AI and Machine Learning. I love to snowboard, hike and binge watch tv shows. 
