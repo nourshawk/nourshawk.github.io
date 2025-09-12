@@ -1,7 +1,9 @@
 ---
-title: "quarto-website-test"
+title: "Nour's website"
 ---
 
 This is a Quarto website.
+
+See About Page for Intro.
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
